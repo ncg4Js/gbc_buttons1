@@ -1,0 +1,65 @@
+/*
+ * FOURJS_START_COPYRIGHT(D,2018)
+ * Property of Four Js*
+ * (c) Copyright Four Js 2018, 2025. All Rights Reserved.
+ * * Trademark of Four Js Development Tools Europe Ltd
+ *   in the United States and elsewhere
+ *
+ * This file can be modified by licensees according to the
+ * product manual.
+ * FOURJS_END_COPYRIGHT */
+
+.gbc_MyMainContainerWidget {
+  header {
+    padding: 1em;
+    background-color: $ui-primary-color-faded;
+    color: $ui-on-primary-color;
+    text-align: center;
+  }
+  footer {
+    padding: 1em;
+    background-color: $ui-primary-color-faded;
+    color: $ui-on-primary-color;
+    text-align: center;
+  }
+
+  .gbc_SideBarDrawer:not(.docked) {
+    top: 90px;
+    bottom: 48px;
+  }
+  
+  .gbc_ButtonWidget .mt-button{
+      background-color: black;
+  }
+
+  .gbc_ButtonWidget .mt-button .disabled{
+      background-color: red; 
+  }
+
+   .gbc_ButtonWidget .disabled{
+      background-color: darkgrey;
+      color: black; 
+  }
+
+  
+  /* hover  */
+  .gbc_ButtonWidget:not(.gbc_isDropDownChild, .gbc_isButtonEditChild) > .gbc_ButtonWidget__root:not(.disabled):hover {
+    background-color: gray;
+  }
+
+  /*
+  .gbc_MyMainContainerWidget .gbc_ButtonWidget .mt-button, 
+  .gbc_MyMainContainerWidget .gbc_MenuWidget.disabled:not([interruptable-active]) .gbc_ButtonWidget .mt-button, 
+  .gbc_MenuWidget.disabled:not([interruptable-active]) .gbc_MyMainContainerWidget .gbc_ButtonWidget .mt-button 
+{
+    background-color: black;
+}
+
+
+.gbc_MyMainContainerWidget .gbc_ButtonWidget .mt-button, .gbc_MyMainContainerWidget .gbc_MenuWidget.disabled:not([interruptable-active]) .gbc_ButtonWidget .mt-button, .gbc_MenuWidget.disabled:not([interruptable-active]) .gbc_MyMainContainerWidget .gbc_ButtonWidget .mt-button {
+    background-color: black;
+    color: yellow;
+}
+*/
+
+}
